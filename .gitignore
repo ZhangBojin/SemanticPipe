@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.rsp
+*.http
+.vs/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+**/packages/*
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+RAG_api/appsettings.json
